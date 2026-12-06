@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "url": "https://raw.githubusercontent.com/KKwer1/PRO-Edit/main/PRO-Edit.exe",
-  "sha256": "70bb529e113382e031a3a028abb6f6113a83c315458c07b9666efb6f07cde5c5",
-  "notes": "У аксессуара снова два поля: тип из списка и отдельное название."
+  "sha256": "dedfb663d20d86f6e742f4ecf893f98cce5a874543a99327294b40b614e7fde6",
+  "notes": "Шаблоны убраны. Холдеры на Ctrl+E, кнопка на панели задач, масштаб 50–150, свои списки и поиск на четырёх языках."
 }
